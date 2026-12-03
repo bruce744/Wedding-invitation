@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a0612">
+  <title>Arun & Sara — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+Telugu:wght@400;600&family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/ap-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <img class="mono" src="assets/ap-logo.png" alt="Arun &amp; Sara monogram">
+    <nav class="dots" id="dots" aria-label="Pages"></nav>
+    <button class="snd" id="soundToggle" type="button" aria-pressed="false">♫ <span>Sound off</span></button>
+  </header>
+
+  <!-- 0 · ENVELOPE: tap the seal, the flap flips open, pull the card out -->
+  <section class="sc on" id="s0" style="background:#3a0a1b">
+    <div class="env" id="env">
+      <div class="art" id="art">
+        <div class="base"></div>
+        <div class="card-wrap"><div class="card" id="card" role="button" aria-label="Pull the invitation card out of the envelope"></div></div>
+        <div class="flap">
+          <div class="fl-front"></div><div class="fl-back"></div>
+          <button class="seal" id="seal" type="button" aria-label="Open the golden seal"><i class="sglow"></i><span class="sealimg"></span></button>
+        </div>
+      </div>
+    </div>
+    <p class="hint pill" id="hint">You are invited · tap the golden seal to open</p>
+  </section>
+
+  <!-- 1 · BLESSINGS -->
+  <section class="sc" id="s1">
+    <div class="in bl">
+      <p class="g1">|| Sri Ganeshaya Namaha ||</p>
+      <div class="om" aria-hidden="true">ॐ</div>
+      <h2 class="ttl">Wedding Invitation</h2>
+      <p class="s">With the blessings of</p>
+      <p class="lord">Lord Venkateswara Swamy</p>
+      <p class="te" lang="te">శ్రీ వేంకటేశ్వర స్వామి వారి ఆశీస్సులతో</p>
+      <p class="c">We cordially invite you to the wedding of</p>
+      <h3 class="nm">Arun <span>&amp;</span> Sara</h3>
+      <p class="dt">11 · December · 2026</p>
+      <p class="ft">Your gracious presence will make this celebration even more special.</p>
+    </div>
+  </section>
+
+  <!-- 2 · FAMILIES -->
+  <section class="sc" id="s2">
+    <div class="in fm">
+      <p class="top">Together with their families</p>
+      <h2 class="fn"><small lang="te">చి.</small> Arun</h2>
+      <div class="amp" aria-hidden="true">&amp;</div>
+      <h2 class="fn"><small lang="te">చి.ల.సౌ.</small> Sara</h2>
+      <p class="req">request the honour of your presence<br>at their wedding</p>
+    </div>
+  </section>
+
+  <!-- 3 · ROYAL LETTER -->
+  <section class="sc" id="s3" style="background-image:url(assets/bg-mandala.jpg)">
+    <div class="rich"></div>
+    <div class="in lt">
+      <p class="eb">THE AUSPICIOUS DAY</p>
+      <h2 class="h2">The royal letter</h2>
+      <div class="scr" id="scr" tabindex="0" role="button" aria-label="Tap to unroll the royal letter">
+        <img class="scr-top" src="assets/s_top.png" alt="">
+        <div class="scr-paper" id="paper">
+          <div class="scr-bg"><img src="assets/s_pt.png" alt=""><div class="scr-mid"></div><img src="assets/s_pb.png" alt=""></div>
+          <div class="scr-text" id="stext">
+            <div class="orn">❦</div>
+            <p class="e2">WITH JOY AND BLESSINGS</p>
+            <h2>By the grace of the divine</h2>
+            <p class="lc">we invite you to celebrate the wedding of</p>
+            <h3>Arun <em>&amp;</em> Sara</h3>
+            <div class="ld"><strong>11</strong><span>DECEMBER<br>2026</span></div>
+            <p class="lc sm">Muhurtham · [time to be announced]</p>
+          </div>
+        </div>
+        <img class="scr-bot" src="assets/s_bot.png" alt="">
+      </div>
+      <p class="hint" id="lhint">tap the letter to unroll it</p>
+    </div>
+  </section>
+
+  <!-- 4 · BARREL -->
+  <section class="sc" id="s4" style="background-image:url(assets/bg-leaves.jpg)">
+    <div class="rich"></div>
+    <div class="in bm">
+      <p class="eb">OUR PRE-WEDDING MOMENTS</p>
+      <h2 class="h2">Our story in pictures</h2>
+      <div class="bw" id="bw" tabindex="0" role="group" aria-label="Photo barrel"><div class="br" id="br"></div></div>
+      <div class="bc"><button class="arrow" id="pv" type="button" aria-label="Previous photo">&#8592;</button><button class="arrow" id="nx" type="button" aria-label="Next photo">&#8594;</button></div>
+    </div>
+  </section>
+
+  <!-- 5 · VENUE -->
+  <section class="sc cream" id="s5">
+    <div class="vs vl"></div><div class="vs vr"></div><div class="kl k1"></div><div class="kl k2"></div>
+    <div class="in vn">
+      <p class="lbd">THE VENUE</p>
+      <h2>[Venue Name]</h2>
+      <p class="adr">[Address, City]</p>
+      <p class="adr">Muhurtham · [time]</p>
+      <div class="btns"><a class="btn" id="mp" target="_blank" rel="noopener">OPEN IN MAPS</a><a class="btn ghost" id="cal" target="_blank" rel="noopener">SAVE THE DATE</a></div>
+    </div>
+  </section>
+
+  <!-- 6 · FEAST -->
+  <section class="sc" id="s6" style="background-image:url(assets/bg-mandala.jpg)">
+    <div class="rich"></div>
+    <div class="in fd">
+      <p class="eb">THE WEDDING FEAST</p>
+      <h2 class="h2">Join us at the table</h2>
+      <ul class="menu">
+        <li><span>Breakfast</span><b>[time]</b></li>
+        <li><span>Muhurtham</span><b>[time]</b></li>
+        <li><span>Wedding feast</span><b>[time]</b></li>
+        <li><span>Reception dinner</span><b>[time]</b></li>
+      </ul>
+      <p class="adr">[Menu details to be added]</p>
+    </div>
+  </section>
+
+  <!-- 7 · COUNTDOWN + RSVP -->
+  <section class="sc" id="s7" style="background-image:url(assets/bg-leaves.jpg)">
+    <div class="rich"></div>
+    <div class="in rv">
+      <div class="rv-l">
+        <p class="eb">COUNTING DOWN TO FOREVER</p>
+        <div class="cd" id="countdown"><div><strong id="days">—</strong><span>DAYS</span></div><div><strong id="hours">—</strong><span>HRS</span></div><div><strong id="minutes">—</strong><span>MIN</span></div><div><strong id="seconds">—</strong><span>SEC</span></div></div>
+        <h2 class="h2 jn">Will you join us?</h2>
+      </div>
+      <form class="rsvp" name="wedding-rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="wedding-rsvp">
+        <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <input name="guestName" type="text" placeholder="Your name" aria-label="Your name" required>
+        <select name="guestCount" aria-label="Number of guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5+">5 or more</option></select>
+        <div class="radios"><label><input type="radio" name="attendance" value="Joyfully accepts" required> Joyfully accepts</label><label><input type="radio" name="attendance" value="Regretfully declines"> Regretfully declines</label></div>
+        <textarea name="message" rows="2" placeholder="A note for the couple (optional)" aria-label="A note for the couple"></textarea>
+        <button class="btn" type="submit">SEND YOUR RESPONSE ✧</button>
+        <p class="fs" id="formStatus" role="status">Responses are saved when this site is hosted on Netlify.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 8 · THANK YOU -->
+  <section class="sc" id="s8">
+    <div class="shade"></div>
+    <div class="rich"></div>
+    <div class="in ty">
+      <p class="eb">WITH LOVE AND GRATITUDE</p>
+      <h2 class="thx">Thank you</h2>
+      <p class="c">Your presence will make our celebration complete.</p>
+      <h3 class="nm">Arun <span>&amp;</span> Sara</h3>
+      <p class="dt">11 · December · 2026</p>
+      <img class="stamp" src="assets/ap-logo.png" alt="Ap">
+    </div>
+  </section>
+
+  <button class="back" id="back" type="button">&#8249; back</button>
+  <button class="tap" id="tap" type="button">tap to continue</button>
+</div>
+<div id="roses" aria-hidden="true"></div>
+<audio id="ambience" loop preload="none"><source src="assets/carnatic-ambience.mp3" type="audio/mpeg"></audio>
+<script src="script.js"></script>
+</body>
+</html>
